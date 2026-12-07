@@ -1,0 +1,6 @@
+# Exclude PDF documentation as requested
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
